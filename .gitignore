@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local environments and sanitized templates
+.env
+.env.*
+.env-*
+.envrc
+*.env
+*.env.*
+*.local
+!.env.example
+
+# Firebase Admin and private credentials
+*serviceAccount*.json
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+.npmrc
+
+# Builds and caches
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+.cache/
+coverage/
+
+# Temporary resume uploads and logs
+uploads/
+logs/
+*.log
+*.log.*
+
+# Redis persistence and database dumps
+*.rdb
+*.aof
+appendonlydir/
+dump/
+dumps/
+*.dump
+*.bson
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# Temporary files and backups
+tmp/
+temp/
+backups/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+.DS_Store
+Thumbs.db
+Desktop.ini
